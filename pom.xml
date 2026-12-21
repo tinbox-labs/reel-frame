@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.clojars.truetourly</groupId>
+  <artifactId>reel-frame</artifactId>
+  <version>0.1.0</version>
+  <packaging>jar</packaging>
+  <name>reel-frame</name>
+  <description>Pure Clojure crop boxes for 9:16, 4:5, 1:1 and 16:9 frames that keep a focal point, plus the caption-safe area of a vertical frame.</description>
+  <url>https://truetourly.com/real-estate-reels</url>
+  <licenses>
+    <license>
+      <name>MIT License</name>
+      <url>https://opensource.org/licenses/MIT</url>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <name>Truetourly team</name>
+    </developer>
+  </developers>
+  <scm>
+    <url>https://github.com/tinbox-labs/reel-frame</url>
+    <connection>scm:git:git://github.com/tinbox-labs/reel-frame.git</connection>
+    <developerConnection>scm:git:ssh://git@github.com/tinbox-labs/reel-frame.git</developerConnection>
+    <tag>v0.1.0</tag>
+  </scm>
+  <dependencies>
+    <dependency>
+      <groupId>org.clojure</groupId>
+      <artifactId>clojure</artifactId>
+      <version>1.11.4</version>
+      <scope>provided</scope>
+    </dependency>
+  </dependencies>
+  <build>
+    <resources>
+      <resource><directory>src</directory></resource>
+    </resources>
+  </build>
+</project>
